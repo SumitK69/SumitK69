@@ -115,19 +115,11 @@ Spring Boot backend integrated with an LLM to power an agentic chatbot, coordina
 ---
 
 ### 📊 GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SumitK69&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumitK69&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
 <div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SumitK69&theme=tokyonight&hide_border=true" alt="streak stats"/>
 </div>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SumitK69&theme=tokyo-night&hide_border=true" width="100%"/>
-</div>
+
 
 ---
 
@@ -136,8 +128,6 @@ Spring Boot backend integrated with an LLM to power an agentic chatbot, coordina
 <div align="center">
 <img src="https://raw.githubusercontent.com/SumitK69/SumitK69/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
-
-> ⚠️ This image won't render until you add the workflow below to your `SumitK69/SumitK69` repo — it's a placeholder URL pointing to a file GitHub Actions generates for you. See the setup steps I've included below.
 
 ---
 
